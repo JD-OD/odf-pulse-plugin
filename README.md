@@ -1,5 +1,7 @@
 # ODF Pulse Plugin Marketplace
 
+> **Deprecated: this plugin is frozen and retired.** The connector's own instructions and guide (sent when you connect) are the source of truth. This plugin will get no further updates.
+
 This repository contains the Open DealFlow Pulse plugin for Claude. Customers can add this marketplace to Claude to install the plugin and connect their Pulse account.
 
 ## Installation

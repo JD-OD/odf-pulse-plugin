@@ -4,6 +4,8 @@ description: Use whenever the user asks about their Open DealFlow Pulse data or 
 ---
 # Working with the Open DealFlow Pulse AI Connector
 
+> **Deprecated: this skill is frozen and retired.** The connector's own instructions and guide are the source of truth. If anything here differs from them, follow them. No further updates will be made here.
+
 **Pulse's own rules come first.** When you connect, Pulse sends working rules for this connection: accounts, changes, messages, blasts, deletes, marketing data and support. Follow them. This skill only adds reminders. If anything here seems to differ from Pulse's rules or a tool's own description, Pulse's rules and the tool description win.
 
 **Start with `get_account_context`** for an account before you first work in it in a session. It gives the account name, timezone, assistant name and the user's remembered preferences. Use the assistant name it returns when the user refers to "Chief" or their assistant.
